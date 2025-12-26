@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - QuantumFunds</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container container">
+            <div class="logo">FundScope</div>
+            <ul class="nav-links">
+                <li><a href="fund-compare.html">Compare</a></li>
+                <li><a href="investor.html">Dashboard</a></li>
+                <li><a href="admin.html">Admin</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="page-header">
+            <h1 class="page-title">Admin Dashboard</h1>
+            <p>Manage users, funds and platform analytics</p>
+        </div>
+
+        <div class="admin-grid">
+            <div class="card admin-card animate">
+                <h3 style="margin-bottom: 1.5rem; color: #333;"><i class="fas fa-users"></i> User Management</h3>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>User ID</th>
+                                <th>Name</th>
+                                <th>Role</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>INV001</td>
+                                <td>Rahul Sharma</td>
+                                <td>Investor</td>
+                                <td><span class="status status-active">Active</span></td>
+                                <td><a href="#" class="btn btn-secondary" style="font-size: 0.8rem; padding: 6px 12px;">View</a></td>
+                            </tr>
+                            <tr>
+                                <td>ADV002</td>
+                                <td>Priya Patel</td>
+                                <td>Advisor</td>
+                                <td><span class="status status-pending">Pending</span></td>
+                                <td><a href="#" class="btn btn-secondary" style="font-size: 0.8rem; padding: 6px 12px;">Approve</a></td>
+                            </tr>
+                            <tr>
+                                <td>ANA003</td>
+                                <td>Vikram Singh</td>
+                                <td>Analyst</td>
+                                <td><span class="status status-active">Active</span></td>
+                                <td><a href="#" class="btn btn-secondary" style="font-size: 0.8rem; padding: 6px 12px;">View</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="card admin-card animate">
+                <h3 style="margin-bottom: 1.5rem; color: #333;"><i class="fas fa-chart-bar"></i> Platform Stats</h3>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">1,247</div>
+                        <div>Total Users</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">₹456 Cr</div>
+                        <div>AUM Tracked</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">89</div>
+                        <div>Active Funds</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">2.3K</div>
+                        <div>Monthly Visits</div>
+                    </div>
+                </div>
+                <div style="margin-top: 1.5rem;"><a href="#" class="btn btn-primary">Generate Report</a></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
